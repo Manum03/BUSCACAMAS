@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base de la ventana. Los colores de las pantallas los define Compose (ui/theme/Theme.kt).
+         colorAccent también colorea los diálogos nativos de fecha y hora. -->
+    <style name="Theme.BuscaCamas" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#8E2447</item>
+        <item name="android:colorAccent">#8E2447</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+
+    <color name="fondo">#FAF7F8</color>
+</resources>
